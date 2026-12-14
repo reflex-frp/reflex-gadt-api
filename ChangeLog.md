@@ -1,5 +1,9 @@
 # Revision history for reflex-gadt-api
 
+## Unreleased
+
+* Allow aeson 2.3
+
 ## 0.4.0.0
 
 * Add `Reflex.Dom.GadtApi.Codec`, exposing the pure `encodeApiRequest` and `serveApiRequest` codecs used by the transports; `serveApiRequest` gives servers a reusable untagged decode/interpret/encode step
